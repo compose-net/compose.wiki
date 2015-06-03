@@ -7,7 +7,7 @@
 <a name="what" />
 ## What Is Compose?
 
-As a result of the work being undertaken on ASP.Net 5, new and improved patterns for dependency injection are being made available. Several of those patterns are shown when working with the new Owin stack, whereby we utilise [`IApplicationBuilder`] to develop isolated and modular service libraries as middleware, which we are placed into the stack using overloads and extensions of [`IServiceCollection`]. Compose steps in to further increase the reusability of those modular extensions, by making them available to more Application hosts such as Command Line Applications and Azure Cloud Workers, not just OWIN.
+As a result of the work being undertaken on ASP.Net 5, new and improved patterns for dependency injection are being made available. Several of those patterns are shown when working with the new Owin stack, whereby we utilise [`IApplicationBuilder`] to develop isolated and modular service libraries as middleware, which are placed into the stack using overloads and extensions of [`IServiceCollection`]. Compose steps in to further increase the reusability of those modular extensions, by making them available to more Application hosts such as Command Line Applications and Azure Cloud Workers, not just OWIN.
 
 Compose is an *unobtrusive* NuGet Package, primarily for use in your Application Hosts. We encourage developers to create *Service Extensions* using `Microsoft.Framework.DependencyInjection`, which Compose will then allow the use of, outside of OWIN. In addition, Compose provides some additional features to assist in managing the composition of your application, without making *any changes* to your service code.
 
